@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Doctor's Schedule</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="container">
+    <header>
+      <h1>Dr. Priya Sharma — Weekly Availability</h1>
+      <p class="lead">View the doctor's available time slots for the week.</p>
+    </header>
+
+    <section class="controls">
+      <label for="doctorSelect">Doctor:</label>
+      <select id="doctorSelect">
+        <!-- JS will populate doctors -->
+      </select>
+
+      <label for="daySelect">Show day:</label>
+      <select id="daySelect">
+        <option value="all">All days</option>
+      </select>
+
+      <label for="search">Search slot:</label>
+      <input id="search" placeholder="e.g. 09:00 or evening" />
+
+      <button id="clear">Clear</button>
+    </section>
+
+    <section class="table-wrap">
+      <table id="scheduleTable" aria-describedby="schedule-desc">
+        <caption id="schedule-desc">Doctor's availability table for each day of the week</caption>
+        <thead>
+          <tr>
+            <th>Day</th>
+            <th>Available</th>
+            <th>Time slots</th>
+          </tr>
+        </thead>
+        <tbody>
+          <!-- JS will populate -->
+        </tbody>
+      </table>
+    </section>
+
+    <section id="summary" class="summary"></section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
